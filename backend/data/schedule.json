@@ -1,0 +1,920 @@
+{
+  "annee": "2025-2026",
+  "formation": "M1 MIAGE",
+  "universite": "Sorbonne Universite",
+  "filiere_ibi": "Intelligence en Business Informatique",
+  "filiere_sbi": "Systemes en Business Informatique",
+  "salle_ibi": "C1401",
+  "salle_sbi": "C1410",
+  "horaire_matin": "9h30-12h30",
+  "horaire_aprem": "14h00-17h00",
+  "sessions": [
+    {
+      "nom": "Session 1",
+      "periode": "Du 8 au 26 septembre 2025",
+      "cours": [
+        {
+          "date": "08/09/2025",
+          "jour": "Lundi",
+          "ibi_matin": "Rentrée 10h-12h (amphi L)",
+          "ibi_aprem": "INF1 (Jean-Philippe)",
+          "sbi_matin": "Rentrée 10h-12h",
+          "sbi_aprem": "INF1 (Arthur)",
+          "note": ""
+        },
+        {
+          "date": "09/09/2025",
+          "jour": "Mardi",
+          "ibi_matin": "",
+          "ibi_aprem": "INF1 (Jean-Philippe)",
+          "sbi_matin": "INF1 (Arthur)",
+          "sbi_aprem": "",
+          "note": ""
+        },
+        {
+          "date": "10/09/2025",
+          "jour": "Mercredi",
+          "ibi_matin": "M1-INF2 ZOOM",
+          "ibi_aprem": "INF4 (Anthony) ZOOM",
+          "sbi_matin": "INF4 (Anthony) ZOOM",
+          "sbi_aprem": "M1-INF2 (ZOOM)",
+          "note": ""
+        },
+        {
+          "date": "11/09/2025",
+          "jour": "Jeudi",
+          "ibi_matin": "M1-INF3 (Eddy) ZOOM",
+          "ibi_aprem": "INF4 (Anthony) ZOOM",
+          "sbi_matin": "INF4 (Anthony) ZOOM",
+          "sbi_aprem": "M1-INF3 (Eddy) ZOOM",
+          "note": ""
+        },
+        {
+          "date": "12/09/2025",
+          "jour": "Vendredi",
+          "ibi_matin": "M1-GO1 (julien)",
+          "ibi_aprem": "M1-INF2",
+          "sbi_matin": "M1-INF2",
+          "sbi_aprem": "M1-MM2 14h-18h",
+          "note": ""
+        },
+        {
+          "date": "15/09/2025",
+          "jour": "Lundi",
+          "ibi_matin": "M1-GO1 (julien)",
+          "ibi_aprem": "M1-MM2",
+          "sbi_matin": "M1-INF2",
+          "sbi_aprem": "M1 REC1",
+          "note": ""
+        },
+        {
+          "date": "16/09/2025",
+          "jour": "Mardi",
+          "ibi_matin": "M1-INF3 (Eddy)",
+          "ibi_aprem": "INF1 (Jean-Philippe)",
+          "sbi_matin": "M1-ISI2 (Karin) 10h-13h",
+          "sbi_aprem": "M1-INF3 (Eddy)",
+          "note": ""
+        },
+        {
+          "date": "17/09/2025",
+          "jour": "Mercredi",
+          "ibi_matin": "M1-INF2",
+          "ibi_aprem": "INF1 (Jean-Philippe)",
+          "sbi_matin": "M1-ISI2 (Karin)",
+          "sbi_aprem": "M1-INF2",
+          "note": ""
+        },
+        {
+          "date": "18/09/2025",
+          "jour": "Jeudi",
+          "ibi_matin": "M1-INF3 (Eddy) ZOOM",
+          "ibi_aprem": "GO2 (Ikram) ZOOM",
+          "sbi_matin": "M1-GO1 (Jules) Censier salle D38",
+          "sbi_aprem": "M1-INF3 (Eddy) ZOOM",
+          "note": ""
+        },
+        {
+          "date": "19/09/2025",
+          "jour": "Vendredi",
+          "ibi_matin": "M1-INF2",
+          "ibi_aprem": "M1-GO1 (julien)",
+          "sbi_matin": "INF1 (Arthur)",
+          "sbi_aprem": "GO2 (Ikram)",
+          "note": ""
+        },
+        {
+          "date": "22/09/2025",
+          "jour": "Lundi",
+          "ibi_matin": "INF1 (Jean-Philippe)",
+          "ibi_aprem": "INF1 (Jean-Philippe)",
+          "sbi_matin": "ISI6",
+          "sbi_aprem": "M1-ISI2 (Karin)",
+          "note": ""
+        },
+        {
+          "date": "23/09/2025",
+          "jour": "Mardi",
+          "ibi_matin": "ISI1 (Rébecca)",
+          "ibi_aprem": "M1-MM2",
+          "sbi_matin": "M1-ISI2 (Karin)",
+          "sbi_aprem": "ISI1 (Rébecca)",
+          "note": ""
+        },
+        {
+          "date": "24/09/2025",
+          "jour": "Mercredi",
+          "ibi_matin": "ISI1 (Emile)",
+          "ibi_aprem": "GO2 (Ikram)",
+          "sbi_matin": "M1-ISI2 (Karin)",
+          "sbi_aprem": "ISI1 (Emile)",
+          "note": ""
+        },
+        {
+          "date": "25/09/2025",
+          "jour": "Jeudi",
+          "ibi_matin": "M1-INF3 (Eddy)",
+          "ibi_aprem": "M1 REC1",
+          "sbi_matin": "M1-MM2 9h-13h",
+          "sbi_aprem": "M1-INF3 (Eddy)",
+          "note": ""
+        },
+        {
+          "date": "26/09/2025",
+          "jour": "Vendredi",
+          "ibi_matin": "M1-INF2",
+          "ibi_aprem": "ISI1 (Emile)",
+          "sbi_matin": "ISI1 (Emile)",
+          "sbi_aprem": "M1-INF2",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "nom": "Session 2",
+      "periode": "Du 13 au 24 octobre 2025",
+      "cours": [
+        {
+          "date": "13/10/2025",
+          "jour": "Lundi",
+          "ibi_matin": "INF4 (Anthony)",
+          "ibi_aprem": "M1-MM2",
+          "sbi_matin": "ISI6",
+          "sbi_aprem": "INF4 (Anthony)",
+          "note": ""
+        },
+        {
+          "date": "14/10/2025",
+          "jour": "Mardi",
+          "ibi_matin": "M1-INF3 (Eddy)",
+          "ibi_aprem": "INF4 (Anthony)",
+          "sbi_matin": "INF4 (Anthony)",
+          "sbi_aprem": "M1-INF3 (Eddy)",
+          "note": ""
+        },
+        {
+          "date": "15/10/2025",
+          "jour": "Mercredi",
+          "ibi_matin": "ISI1 (Emile)",
+          "ibi_aprem": "INF4 (Anthony)",
+          "sbi_matin": "INF4 (Anthony)",
+          "sbi_aprem": "ISI1 (Emile)",
+          "note": ""
+        },
+        {
+          "date": "16/10/2025",
+          "jour": "Jeudi",
+          "ibi_matin": "M1-MM2",
+          "ibi_aprem": "ISI1 (Emile)",
+          "sbi_matin": "ISI1 (Emile)",
+          "sbi_aprem": "M1-GO1 (Jules)",
+          "note": ""
+        },
+        {
+          "date": "17/10/2025",
+          "jour": "Vendredi",
+          "ibi_matin": "M1-INF2",
+          "ibi_aprem": "INF1 (Jean-Philippe)",
+          "sbi_matin": "M1 REC1",
+          "sbi_aprem": "M1-INF2",
+          "note": ""
+        },
+        {
+          "date": "20/10/2025",
+          "jour": "Lundi",
+          "ibi_matin": "M1-INF2",
+          "ibi_aprem": "M1-MM2",
+          "sbi_matin": "ISI6",
+          "sbi_aprem": "M1-INF2",
+          "note": ""
+        },
+        {
+          "date": "21/10/2025",
+          "jour": "Mardi",
+          "ibi_matin": "M1-ISI2 (Kamil)",
+          "ibi_aprem": "M1-ISI2 (Kamil)",
+          "sbi_matin": "INF1 (Arthur)",
+          "sbi_aprem": "INF1 (Arthur)",
+          "note": ""
+        },
+        {
+          "date": "22/10/2025",
+          "jour": "Mercredi",
+          "ibi_matin": "M1 REC1",
+          "ibi_aprem": "M1-INF2",
+          "sbi_matin": "M1-INF2",
+          "sbi_aprem": "M1-ISI2 (Karin)",
+          "note": ""
+        },
+        {
+          "date": "23/10/2025",
+          "jour": "Jeudi",
+          "ibi_matin": "M1-INF3 (Eddy)",
+          "ibi_aprem": "INF1 (Jean-Philippe)",
+          "sbi_matin": "M1-ISI2 (Karin)",
+          "sbi_aprem": "M1-INF3 (Eddy)",
+          "note": ""
+        },
+        {
+          "date": "24/10/2025",
+          "jour": "Vendredi",
+          "ibi_matin": "M1-MM2",
+          "ibi_aprem": "M1-INF2 C2204",
+          "sbi_matin": "M1-MM2 9h-13h",
+          "sbi_aprem": "M1-INF2 C2204",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "nom": "Session 3",
+      "periode": "Du 17 au 21 novembre 2025",
+      "cours": [
+        {
+          "date": "17/11/2025",
+          "jour": "Lundi",
+          "ibi_matin": "M1-GO1 (julien)",
+          "ibi_aprem": "M1-GO1 (julien)",
+          "sbi_matin": "M1 REC1",
+          "sbi_aprem": "",
+          "note": "Lancement du projet \ntuteuré IA (présence obligatoire)"
+        },
+        {
+          "date": "18/11/2025",
+          "jour": "Mardi",
+          "ibi_matin": "",
+          "ibi_aprem": "M1 REC1",
+          "sbi_matin": "M1-MM2",
+          "sbi_aprem": "GO2 (Ikram)",
+          "note": ""
+        },
+        {
+          "date": "19/11/2025",
+          "jour": "Mercredi",
+          "ibi_matin": "M1-ISI2 (Kamil)",
+          "ibi_aprem": "M1-ISI2 (Kamil)",
+          "sbi_matin": "INF1 (Arthur)",
+          "sbi_aprem": "M1-ISI2 (Karin)",
+          "note": ""
+        },
+        {
+          "date": "20/11/2025",
+          "jour": "Jeudi",
+          "ibi_matin": "M1-INF3 (Eddy) 9h-13h",
+          "ibi_aprem": "GO2 (Ikram)",
+          "sbi_matin": "M1-ISI2 (Karin)",
+          "sbi_aprem": "M1-INF3 (Eddy) 13h30-17h30",
+          "note": ""
+        },
+        {
+          "date": "21/11/2025",
+          "jour": "Vendredi",
+          "ibi_matin": "M1-MM2",
+          "ibi_aprem": "M1-INF2",
+          "sbi_matin": "M1-INF2",
+          "sbi_aprem": "M1-ISI2 (Karin)",
+          "note": ""
+        },
+        {
+          "date": "24/11/2025",
+          "jour": "Lundi",
+          "ibi_matin": "M1-INF2",
+          "ibi_aprem": "M1-MM2",
+          "sbi_matin": "ISI6",
+          "sbi_aprem": "M1-INF2",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "nom": "Session 4",
+      "periode": "Du 5 au 16 janvier 2026",
+      "cours": [
+        {
+          "date": "05/01/2026",
+          "jour": "Lundi",
+          "ibi_matin": "partiel INF3 (E) 9h-10h30 AMPHI L + partiel INF1 (JP) 11h-12h30 AMPHI L",
+          "ibi_aprem": "M1 REC1",
+          "sbi_matin": "partiel INF3 (E) 9h-10h30 AMPHI L",
+          "sbi_aprem": "INF1 (Arthur)",
+          "note": "convocation envoyée"
+        },
+        {
+          "date": "06/01/2026",
+          "jour": "Mardi",
+          "ibi_matin": "ISI1 (Emile)",
+          "ibi_aprem": "M1-MM1",
+          "sbi_matin": "M1-MM1",
+          "sbi_aprem": "ISI1 (Emile)",
+          "note": ""
+        },
+        {
+          "date": "07/01/2026",
+          "jour": "Mercredi",
+          "ibi_matin": "M1-MM2",
+          "ibi_aprem": "ISI1 (Emile)",
+          "sbi_matin": "ISI1 (Emile)",
+          "sbi_aprem": "M1-MM2",
+          "note": ""
+        },
+        {
+          "date": "08/01/2026",
+          "jour": "Jeudi",
+          "ibi_matin": "M1-MM1",
+          "ibi_aprem": "M1-GO1 (julien)",
+          "sbi_matin": "M1 REC1",
+          "sbi_aprem": "M1-MM1",
+          "note": ""
+        },
+        {
+          "date": "09/01/2026",
+          "jour": "Vendredi",
+          "ibi_matin": "M1-ISI2 (Kamil)",
+          "ibi_aprem": "M1-MM1",
+          "sbi_matin": "M1-MM1",
+          "sbi_aprem": "M1-MM2",
+          "note": ""
+        },
+        {
+          "date": "12/01/2026",
+          "jour": "Lundi",
+          "ibi_matin": "M1-MM1",
+          "ibi_aprem": "M1-ISI2 (Kamil)",
+          "sbi_matin": "INF1 (Arthur)",
+          "sbi_aprem": "M1-MM1",
+          "note": "MM2 17h-18h"
+        },
+        {
+          "date": "13/01/2026",
+          "jour": "Mardi",
+          "ibi_matin": "ISI1 (Emile)",
+          "ibi_aprem": "M1-MM1",
+          "sbi_matin": "M1-MM1",
+          "sbi_aprem": "ISI1 (Emile)",
+          "note": ""
+        },
+        {
+          "date": "14/01/2026",
+          "jour": "Mercredi",
+          "ibi_matin": "M1-ISI2 (Kamil)",
+          "ibi_aprem": "M1-ISI2 (Kamil)",
+          "sbi_matin": "INF1 (Arthur)",
+          "sbi_aprem": "INF1 (Arthur)",
+          "note": ""
+        },
+        {
+          "date": "15/01/2026",
+          "jour": "Jeudi",
+          "ibi_matin": "M1-MM1 B12-008",
+          "ibi_aprem": "M1-MM1",
+          "sbi_matin": "M1-MM1 B12-008",
+          "sbi_aprem": "M1-GO1 (Jules)",
+          "note": ""
+        },
+        {
+          "date": "16/01/2026",
+          "jour": "Vendredi",
+          "ibi_matin": "",
+          "ibi_aprem": "",
+          "sbi_matin": "M1-GO1 (Jules)",
+          "sbi_aprem": "M1-MM1",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "nom": "Session 5",
+      "periode": "Du 2 au 13 fevrier 2026",
+      "cours": [
+        {
+          "date": "02/02/2026",
+          "jour": "Lundi",
+          "ibi_matin": "partiel ISI1 (Emile) AMPHI L",
+          "ibi_aprem": "partiel INF2 (Anis) B13-007",
+          "sbi_matin": "partiel ISI1 (Emile) AMPHI L",
+          "sbi_aprem": "partiel INF2 (Anis) B13-007",
+          "note": "convocation"
+        },
+        {
+          "date": "03/02/2026",
+          "jour": "Mardi",
+          "ibi_matin": "partiel MM1 (Shuyan) B13-007",
+          "ibi_aprem": "partiel GO1 (Julien) C12-001",
+          "sbi_matin": "partiel MM1 (Shuyan) B13-007",
+          "sbi_aprem": "partiel INF1 (arthur) C22-004",
+          "note": "envoyée"
+        },
+        {
+          "date": "04/02/2026",
+          "jour": "Mercredi",
+          "ibi_matin": "partiel MM2 (alexandre) C22-004",
+          "ibi_aprem": "partiel ISI2 (kamil) C22-004",
+          "sbi_matin": "",
+          "sbi_aprem": "(13h-17h) partiel ISI2 (karin) B15-010 + MM2 (arianna) B13-007",
+          "note": ""
+        },
+        {
+          "date": "05/02/2026",
+          "jour": "Jeudi",
+          "ibi_matin": "TC1",
+          "ibi_aprem": "INF1 (Jean-Philippe)",
+          "sbi_matin": "M1-GO1 (Jules)",
+          "sbi_aprem": "M1-GO1 (Jules)",
+          "note": ""
+        },
+        {
+          "date": "06/02/2026",
+          "jour": "Vendredi",
+          "ibi_matin": "M1-ISI2 (Kamil)",
+          "ibi_aprem": "ISI3 - BPM (irina)",
+          "sbi_matin": "ISI3 - BPM (irina)",
+          "sbi_aprem": "GO2 (Ikram)",
+          "note": ""
+        },
+        {
+          "date": "09/02/2026",
+          "jour": "Lundi",
+          "ibi_matin": "INF6-cloud",
+          "ibi_aprem": "INF8 (nourhène)",
+          "sbi_matin": "ISI3 - BPM (irina)",
+          "sbi_aprem": "INF6-cloud",
+          "note": ""
+        },
+        {
+          "date": "10/02/2026",
+          "jour": "Mardi",
+          "ibi_matin": "INF5-AlgoAv (D. Diaz)",
+          "ibi_aprem": "GO2 (Ikram)",
+          "sbi_matin": "M1-ISI5 (mod ev) (rebecca) - en autonomie",
+          "sbi_aprem": "INF5-AlgoAv (D. Diaz)",
+          "note": ""
+        },
+        {
+          "date": "11/02/2026",
+          "jour": "Mercredi",
+          "ibi_matin": "INF6-cloud",
+          "ibi_aprem": "INF8 (nourhène)",
+          "sbi_matin": "M1-GO1 (Jules)",
+          "sbi_aprem": "INF6-cloud",
+          "note": ""
+        },
+        {
+          "date": "12/02/2026",
+          "jour": "Jeudi",
+          "ibi_matin": "ISI3 - BPM (irina)",
+          "ibi_aprem": "INF6-cloud",
+          "sbi_matin": "INF6-cloud",
+          "sbi_aprem": "M1-ISI5 (mod ev) (rebecca)",
+          "note": ""
+        },
+        {
+          "date": "13/02/2026",
+          "jour": "Vendredi",
+          "ibi_matin": "INF5-AlgoAv (D. Diaz)",
+          "ibi_aprem": "GO2 (Ikram)",
+          "sbi_matin": "M1-ISI5 (mod ev) (rebecca)",
+          "sbi_aprem": "INF5-AlgoAv (D. Diaz)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "nom": "Session 6",
+      "periode": "Mars 2026",
+      "cours": [
+        {
+          "date": "09/03/2026",
+          "jour": "Lundi",
+          "ibi_matin": "ISI3 - BPM (irina)",
+          "ibi_aprem": "M1 REC1",
+          "sbi_matin": "M1 REC1",
+          "sbi_aprem": "ISI3 - BPM (irina)",
+          "note": ""
+        },
+        {
+          "date": "10/03/2026",
+          "jour": "Mardi",
+          "ibi_matin": "INF5-AlgoAv (D. Diaz)",
+          "ibi_aprem": "ISI4-eth&dev (groupe 1)",
+          "sbi_matin": "ISI4-eth&dev (groupe 1)",
+          "sbi_aprem": "INF5-AlgoAv (D. Diaz)",
+          "note": "12h30-13h30: TC2"
+        },
+        {
+          "date": "11/03/2026",
+          "jour": "Mercredi",
+          "ibi_matin": "INF6-cloud",
+          "ibi_aprem": "TC1",
+          "sbi_matin": "M1-GO1 (Jules)",
+          "sbi_aprem": "INF6-cloud",
+          "note": ""
+        },
+        {
+          "date": "12/03/2026",
+          "jour": "Jeudi",
+          "ibi_matin": "INF8 (wejden)",
+          "ibi_aprem": "INF6-cloud",
+          "sbi_matin": "INF6-cloud",
+          "sbi_aprem": "",
+          "note": ""
+        },
+        {
+          "date": "13/03/2026",
+          "jour": "Vendredi",
+          "ibi_matin": "INF5-AlgoAv (D. Diaz)",
+          "ibi_aprem": "",
+          "sbi_matin": "",
+          "sbi_aprem": "INF5-AlgoAv (D. Diaz)",
+          "note": ""
+        },
+        {
+          "date": "16/03/2026",
+          "jour": "Lundi",
+          "ibi_matin": "INF8 (wejden)",
+          "ibi_aprem": "INF6-cloud",
+          "sbi_matin": "INF6-cloud",
+          "sbi_aprem": "GO2 (Ikram)",
+          "note": ""
+        },
+        {
+          "date": "20/03/2026",
+          "jour": "Vendredi",
+          "ibi_matin": "ISI4-eth&dev (nicolas herbaut)",
+          "ibi_aprem": "INF5-AlgoAv (D. Diaz)",
+          "sbi_matin": "INF5-AlgoAv (D. Diaz)",
+          "sbi_aprem": "ISI4-eth&dev (nicolas herbaut)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "nom": "Session 7",
+      "periode": "Avril 2026",
+      "cours": [
+        {
+          "date": "06/04/2026",
+          "jour": "Lundi",
+          "ibi_matin": "Pâques",
+          "ibi_aprem": "",
+          "sbi_matin": "Pâques",
+          "sbi_aprem": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "nom": "Session 8",
+      "periode": "Avril-Mai 2026",
+      "cours": [
+        {
+          "date": "25/05/2026",
+          "jour": "Lundi",
+          "ibi_matin": "Pentecôte",
+          "ibi_aprem": "",
+          "sbi_matin": "Pentecôte",
+          "sbi_aprem": "",
+          "note": ""
+        },
+        {
+          "date": "26/05/2026",
+          "jour": "Mardi",
+          "ibi_matin": "Soutenances projets tutorés (Irina + Nourhène)",
+          "ibi_aprem": "INF7-Veille (Nicolas-Zoom)",
+          "sbi_matin": "",
+          "sbi_aprem": "",
+          "note": ""
+        },
+        {
+          "date": "27/05/2026",
+          "jour": "Mercredi",
+          "ibi_matin": "INF9 Emmanuel",
+          "ibi_aprem": "INF7-Veille (Nicolas-Zoom)",
+          "sbi_matin": "TC1",
+          "sbi_aprem": "",
+          "note": ""
+        },
+        {
+          "date": "28/05/2026",
+          "jour": "Jeudi",
+          "ibi_matin": "INF8 (nourhène)",
+          "ibi_aprem": "INF8 (nourhène)",
+          "sbi_matin": "M1-ISI5 (Carine)",
+          "sbi_aprem": "M1-ISI5 (Carine)",
+          "note": ""
+        },
+        {
+          "date": "29/05/2026",
+          "jour": "Vendredi",
+          "ibi_matin": "",
+          "ibi_aprem": "",
+          "sbi_matin": "",
+          "sbi_aprem": "INF7-Veille (Nicolas-Zoom)",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "nom": "Session 9",
+      "periode": "Mai-Juin 2026",
+      "cours": [
+        {
+          "date": "08/06/2026",
+          "jour": "Lundi",
+          "ibi_matin": "CAISE",
+          "ibi_aprem": "",
+          "sbi_matin": "",
+          "sbi_aprem": "",
+          "note": ""
+        },
+        {
+          "date": "15/06/2026",
+          "jour": "Lundi",
+          "ibi_matin": "partiel ISI4 (R)",
+          "ibi_aprem": "partiel INF8  (Nourhène)",
+          "sbi_matin": "",
+          "sbi_aprem": "",
+          "note": ""
+        },
+        {
+          "date": "16/06/2026",
+          "jour": "Mardi",
+          "ibi_matin": "GO3 (Héla)",
+          "ibi_aprem": "GO3 (Héla)",
+          "sbi_matin": "",
+          "sbi_aprem": "",
+          "note": ""
+        },
+        {
+          "date": "17/06/2026",
+          "jour": "Mercredi",
+          "ibi_matin": "INF7-Veille (Nicolas-Zoom) - Soutenances",
+          "ibi_aprem": "",
+          "sbi_matin": "",
+          "sbi_aprem": "",
+          "note": ""
+        },
+        {
+          "date": "18/06/2026",
+          "jour": "Jeudi",
+          "ibi_matin": "ISI3 - BPM (irina)",
+          "ibi_aprem": "ISI3 - BPM (irina)",
+          "sbi_matin": "",
+          "sbi_aprem": "",
+          "note": ""
+        },
+        {
+          "date": "19/06/2026",
+          "jour": "Vendredi",
+          "ibi_matin": "GO3 (Héla)",
+          "ibi_aprem": "GO3 (Héla)",
+          "sbi_matin": "",
+          "sbi_aprem": "",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "nom": "Session 10",
+      "periode": "Juin 2026 (partiels)",
+      "cours": []
+    }
+  ],
+  "matieres": [
+    {
+      "code": "M1-INF1",
+      "nom": "Architectures logcielles et Web",
+      "semestre": "S1",
+      "cm_h": "15.0",
+      "td_h": "15.0",
+      "ens_ibi": "Jean-Philippe Nondedeo (autre groupe Arthur Jacquemin)",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-INF2",
+      "nom": "Frameworks, Composants métiers et Web services",
+      "semestre": "S1",
+      "cm_h": "19.5",
+      "td_h": "19.5",
+      "ens_ibi": "Anis Bahmani",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-INF3",
+      "nom": "Bases de données non SQL",
+      "semestre": "S1",
+      "cm_h": "15.0",
+      "td_h": "15.0",
+      "ens_ibi": "Eddy Kiomba",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-ISI1",
+      "nom": "Modèles de l'ingénierie des SI",
+      "semestre": "S1",
+      "cm_h": "15.0",
+      "td_h": "15.0",
+      "ens_ibi": "Rébecca Deneckère, Emile Boukare Bonkoungou",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-ISI2",
+      "nom": "Gestion de projet avancée",
+      "semestre": "S1",
+      "cm_h": "15.0",
+      "td_h": "15.0",
+      "ens_ibi": "Kamil Dakiche",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-MM1",
+      "nom": "Méthodes statistiques",
+      "semestre": "S1",
+      "cm_h": "15.0",
+      "td_h": "15.0",
+      "ens_ibi": "Shuyan Liu",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-MM2",
+      "nom": "Graphes et algorithmes",
+      "semestre": "S1",
+      "cm_h": "15.0",
+      "td_h": "15.0",
+      "ens_ibi": "Alexandre Skoda (autre groupe Arianna Novaro)",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-GO1",
+      "nom": "Droit",
+      "semestre": "S1",
+      "cm_h": "12.0",
+      "td_h": "12.0",
+      "ens_ibi": "Julien Bellaiche (autre groupe: Jules Billard) - an prochain: Fabrice Mattatia",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-TC1",
+      "nom": "Techniques de communication et MBTI",
+      "semestre": "S1",
+      "cm_h": "",
+      "td_h": "15.0",
+      "ens_ibi": "TC: Carine Hahn",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-REC1",
+      "nom": "Introduction à la recherche et aux projets scientifiques",
+      "semestre": "S1",
+      "cm_h": "",
+      "td_h": "15.0",
+      "ens_ibi": "Rébecca Deneckère",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-GO2",
+      "nom": "Atelier \"Créativité & innovation\"",
+      "semestre": "S1",
+      "cm_h": "",
+      "td_h": "18.0",
+      "ens_ibi": "Ikram Yacoubi",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-INF4",
+      "nom": "Atelier Python pour l'analyse de données",
+      "semestre": "S1",
+      "cm_h": "",
+      "td_h": "15.0",
+      "ens_ibi": "Anthony Lannes",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-INF5",
+      "nom": "Algorithmique avancée",
+      "semestre": "S2",
+      "cm_h": "15.0",
+      "td_h": "15.0",
+      "ens_ibi": "Daniel Diaz",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-INF6",
+      "nom": "Cloud computing",
+      "semestre": "S2",
+      "cm_h": "12.0",
+      "td_h": "15.0",
+      "ens_ibi": "Maxime Pierront",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-INF8",
+      "nom": "Intelligence Artificielle",
+      "semestre": "S2",
+      "cm_h": "15.0",
+      "td_h": "15.0",
+      "ens_ibi": "Nourhene Ben Rabah, Daniel Diaz, Wejden et Edouard",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-ISI3",
+      "nom": "Modèles et outils pour les processus",
+      "semestre": "S2",
+      "cm_h": "15.0",
+      "td_h": "15.0",
+      "ens_ibi": "Irina Rychkova",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-ISI4",
+      "nom": "Ethique et Développement durable",
+      "semestre": "S2",
+      "cm_h": "15.0",
+      "td_h": "15.0",
+      "ens_ibi": "Rébecca Deneckere / Karin Roland",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-MM3",
+      "nom": "Techniques mathématiques pour l'aide à la décision",
+      "semestre": "S2",
+      "cm_h": "15.0",
+      "td_h": "15.0",
+      "ens_ibi": "Lukas Lapidus (trouver remplacant)",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-GO3",
+      "nom": "Marketing digital",
+      "semestre": "S2",
+      "cm_h": "9.0",
+      "td_h": "9.0",
+      "ens_ibi": "Héla Cherif",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-TC2",
+      "nom": "Techniques de communication et MBTI",
+      "semestre": "S2",
+      "cm_h": "",
+      "td_h": "15.0",
+      "ens_ibi": "MBTI: Helene Dumont",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-INF7",
+      "nom": "Atelier \"Veille technologique\"",
+      "semestre": "S2",
+      "cm_h": "",
+      "td_h": "18.0",
+      "ens_ibi": "Nicolas Lebacq (3j)",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-INF9",
+      "nom": "Atelier IA (robotique, NLP...)",
+      "semestre": "S2",
+      "cm_h": "",
+      "td_h": "15.0",
+      "ens_ibi": "Emmanuel Deniaux",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-PRO1",
+      "nom": "Projet tuteuré IA",
+      "semestre": "S2",
+      "cm_h": "",
+      "td_h": "9.0",
+      "ens_ibi": "Nourhene Ben Rabah",
+      "ens_sbi": ""
+    },
+    {
+      "code": "M1-PRO2",
+      "nom": "Mémoire \"Etat de l'art\" couplé à une mission en entreprise de 2 mois minimum",
+      "semestre": "S2",
+      "cm_h": "",
+      "td_h": "",
+      "ens_ibi": "",
+      "ens_sbi": ""
+    }
+  ]
+}
